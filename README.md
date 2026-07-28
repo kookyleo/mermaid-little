@@ -1,5 +1,15 @@
 # mermaid-little
 
+> **This repository is no longer the development home for mermaid-little.**
+>
+> The project has been merged into
+> [**Actrium/supramark**](https://github.com/Actrium/supramark) via `git subtree`
+> and now lives at
+> [`crates/mermaid-little/`](https://github.com/Actrium/supramark/tree/main/crates/mermaid-little).
+> Ongoing development and issues are handled there.
+>
+> The history here remains available for reference.
+
 [中文](README.zh.md) | English
 
 A lightweight Rust reimplementation of [Mermaid](https://mermaid.js.org/),

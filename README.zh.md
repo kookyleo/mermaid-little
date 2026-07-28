@@ -1,5 +1,14 @@
 # mermaid-little
 
+> **本仓库已不再是 mermaid-little 的开发地。**
+>
+> 项目已通过 `git subtree` 并入
+> [**Actrium/supramark**](https://github.com/Actrium/supramark)，现位于
+> [`crates/mermaid-little/`](https://github.com/Actrium/supramark/tree/main/crates/mermaid-little)。
+> 后续开发与 issue 都在那边处理。
+>
+> 此处历史保留供查阅。
+
 中文 | [English](README.md)
 
 [Mermaid](https://mermaid.js.org/) 的轻量级 Rust 重新实现，目标是与上游 `mermaid@11.14.0` 产生 **逐字节一致的 SVG 输出**。
